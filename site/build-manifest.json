@@ -1,5 +1,5 @@
 {
-  "source_commit": "b4fb12802766ba89b4e7a81299b2a0d1cd51c803",
+  "source_commit": "a4f78c3bed2370817732297e617373701e1a732a",
   "base_path": "/civitassolis-staging",
   "origin": "https://rosacruzaurea.github.io",
   "noindex": true,
@@ -63,5 +63,5 @@
     "it"
   ],
   "videos": 87,
-  "publications": 6
+  "publications": 7
 }
